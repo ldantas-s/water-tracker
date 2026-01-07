@@ -1,0 +1,6 @@
+export const generateId = (length = 8) => {
+  const head = Date.now().toString(32);
+  const tail = Math.random().toString(32).substring(2);
+
+  return (head + tail).substring(0, length);
+};
