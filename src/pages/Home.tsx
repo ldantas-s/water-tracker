@@ -5,7 +5,7 @@ export const Home = () => {
   const progress = Math.min(current / goal, 1);
 
   return (
-    <div className="flex flex-col justify-center items-center dark:bg-black  ">
+    <div className="flex flex-col justify-center items-center">
       <h1 className="text-4xl text-blue-600 font-bold mb-8">Water Tracker</h1>
       <p className="text-4xl font-bold text-blue-600">{current} ml</p>
 

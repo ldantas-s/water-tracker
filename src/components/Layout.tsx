@@ -1,5 +1,8 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { WaterProvider } from "../context/WaterContext";
 import { Outlet, NavLink } from "react-router-dom";
+import { faCalendar } from "@fortawesome/free-regular-svg-icons";
+import { faDroplet, faGear } from "@fortawesome/free-solid-svg-icons";
 
 export default function Layout() {
   return (
@@ -10,32 +13,41 @@ export default function Layout() {
         </main>
 
         {/* Bottom Navigation */}
-        <nav className="h-14 flex justify-around items-center bg-slate-800 border-t border-slate-700">
+        <nav className="h-20 flex justify-around items-center bg-white shadow-2xl dark:bg-slate-800 ">
           <NavLink
             to="/"
             className={({ isActive }) =>
-              isActive ? "text-blue-400" : "text-slate-400"
+              `flex flex-col justify-center items-center gap-1 ${
+                isActive ? "text-blue-400" : "text-slate-400"
+              }`
             }
           >
-            Home
+            <FontAwesomeIcon icon={faDroplet} />
+            <span className="text-sm">Home</span>
           </NavLink>
 
           <NavLink
             to="/history"
             className={({ isActive }) =>
-              isActive ? "text-blue-400" : "text-slate-400"
+              `flex flex-col justify-center items-center gap-1 ${
+                isActive ? "text-blue-400" : "text-slate-400"
+              }`
             }
           >
-            Histórico
+            <FontAwesomeIcon icon={faCalendar} />
+            <span className="text-sm">History</span>
           </NavLink>
 
           <NavLink
             to="/settings"
             className={({ isActive }) =>
-              isActive ? "text-blue-400" : "text-slate-400"
+              `flex flex-col justify-center items-center gap-1 ${
+                isActive ? "text-blue-400" : "text-slate-400"
+              }`
             }
           >
-            Configurações
+            <FontAwesomeIcon icon={faGear} />
+            <span className="text-sm">Settings</span>
           </NavLink>
         </nav>
       </div>

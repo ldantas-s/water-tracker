@@ -26,7 +26,7 @@ export const Settings = () => {
   }, [goal, yourBottle]);
 
   return (
-    <div className="w-screen flex flex-col bg-white dark:bg-black pt-24">
+    <div className="w-screen flex flex-col pt-24">
       <p className="text-2xl font-bold text-blue-600 mb-6">Configurações</p>
 
       <div className="flex flex-col gap-4">

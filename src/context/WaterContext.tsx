@@ -1,3 +1,4 @@
+import { formatDate } from "../utils/formatDate";
 import { WaterStorage } from "../storage/WaterStorage";
 import type { WaterContextType, WaterEntry } from "../types/Water.type";
 import { generateId } from "../utils/generateID";
@@ -6,7 +7,7 @@ import { createContext, useContext, useEffect, useState } from "react";
 
 const WaterContext = createContext<WaterContextType | null>(null);
 
-const todayKey = () => new Date().toISOString().split("T")[0];
+const todayKey = () => formatDate(new Date()).replaceAll("/", "-");
 
 export function WaterProvider({ children }: { children: React.ReactNode }) {
   const waterStorage = WaterStorage;
