@@ -6,7 +6,7 @@ export const Home = () => {
 
   return (
     <div className="flex flex-col justify-center items-center">
-      <h1 className="text-4xl text-blue-600 font-bold mb-8">Water Tracker</h1>
+      <h1 className="text-4xl text-blue-600 font-bold mb-8">Water Goal</h1>
       <p className="text-4xl font-bold text-blue-600">{current} ml</p>
 
       <p className="text-gray-500 dark:text-gray-400 mt-2">de {goal} ml</p>

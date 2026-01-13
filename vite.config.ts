@@ -12,8 +12,8 @@ export default defineConfig({
       registerType: "autoUpdate",
       includeAssets: ["favicon.svg", "apple-touch-icon.png"],
       manifest: {
-        name: "Water Tracker",
-        short_name: "WaterTracker",
+        name: "Water Goal",
+        short_name: "WaterGoal",
         description: "Tracking your drink water",
         theme_color: "#0f172a",
         background_color: "#0f172a",
